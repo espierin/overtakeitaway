@@ -96,6 +96,15 @@
         "sebastian-vettel"
       ],
       "generated_at": "2026-11-26T04:48:12.291312+00:00"
+    },
+    "c38237621ddb418b7e62b4140987bd3a473720008f167f35d62b19273e8a4486": {
+      "file": "results/c38237621ddb418b7e62b4140987bd3a473720008f167f35d62b19273e8a4486.json",
+      "drivers": [
+        "lewis-hamilton",
+        "michael-schumacher",
+        "sebastian-vettel"
+      ],
+      "generated_at": "2026-12-15T07:18:52.076861+00:00"
     }
   }
 }
