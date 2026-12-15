@@ -105,6 +105,14 @@
         "sebastian-vettel"
       ],
       "generated_at": "2026-12-15T07:18:52.076861+00:00"
+    },
+    "023ab05c5f033d8d1723f57040720627ae63442a82be68b193cbdddfd8636b1a": {
+      "file": "results/023ab05c5f033d8d1723f57040720627ae63442a82be68b193cbdddfd8636b1a.json",
+      "drivers": [
+        "charles-leclerc",
+        "lewis-hamilton"
+      ],
+      "generated_at": "2026-12-15T08:12:10.293746+00:00"
     }
   }
 }
